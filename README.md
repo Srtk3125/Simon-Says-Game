@@ -28,14 +28,6 @@ Test your memory, concentration, and reflexes!
 
 ---
 
-## 📸 Game Preview
-
-\<!-- Add your game screenshot here -->
-
-\<!-- ![Simon Says Game Preview]\(assets/preview\.png) -->
-
----
-
 ## 📂 Project Structure
 
 ```text
